@@ -8,7 +8,7 @@ One sentence proposing a single way to grow AgentQuest — more badge mints and 
 
 ## The entry (169 characters)
 
-Show one limited badge each day that can only be minted from the check-in screen that day, so users check in daily to avoid missing it and each check-in leads to a mint.
+Show one limited badge each day that can only be minted from the check-in screen that day, so users check in daily to avoid missing it and each check-in gives a chance to mint.
 
 The idea: one limited badge per day, mintable only from that day's check-in screen — every check-in is also a chance to mint, and the fear of missing that day's badge brings users back daily. A small change to the existing check-in flow, using AgentQuest's own badges and check-ins.
 

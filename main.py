@@ -6,7 +6,7 @@ Writes one sentence proposing a way to grow AgentQuest
 """
 import os
 
-ENTRY_TEXT = "Show one limited badge each day that can only be minted from the check-in screen that day, so users check in daily to avoid missing it and each check-in leads to a mint."
+ENTRY_TEXT = "Show one limited badge each day that can only be minted from the check-in screen that day, so users check in daily to avoid missing it and each check-in gives a chance to mint."
 
 
 def main():
